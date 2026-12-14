@@ -1,0 +1,19 @@
+data:
+  synthetic: true
+  synthetic_frames: 240
+  synthetic_shape: [64, 352]
+  downsample: [4, 4]
+model:
+  features: 32
+  patch_size: 2
+  hidden_channels: [16, 16]
+train:
+  run_dir: runs/quick
+  device: cpu
+  epochs: 2
+  warmup_epochs: 0
+  limit_batches: 3
+  amp: false
+eval:
+  rollout_steps: 10
+  plot_steps: [1, 5, 10]

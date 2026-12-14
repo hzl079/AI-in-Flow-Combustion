@@ -1,0 +1,20 @@
+data:
+  h5: RDE_data_H2.h5
+  coord: RDE_data_H2_coordinate.h5
+  # RDE_data_H2.h5 实测为 (953, 5, 256, 1408)：按 ch3/(ch0*ch4)≈340 J/(kg·K)
+  # 推断为 [rho, u, v, p, T]（kg/m3, m/s, m/s, Pa, K）；x/y 速度方向待确认。
+  variables: [rho, u, v, p, T]
+  downsample: [2, 2]
+  # 预处理缓存：首次用 --build-cache 生成，多卡共享 memmap；配置或源文件变化会自动失效。
+  cache: cache/rde_128x704.npy
+model:
+  patch_size: 4
+  hidden_channels: [32, 32]
+train:
+  run_dir: runs/full
+  device: cuda
+  epochs: 300
+  warmup_epochs: 5
+eval:
+  rollout_steps: 50
+  plot_steps: [1, 5, 10, 25, 50]

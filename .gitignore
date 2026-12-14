@@ -1,0 +1,17 @@
+# Runtime artifacts
+runs/
+cache/
+
+# Data files (large, license-restricted)
+*.h5
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Scratch / secrets
+tmp_*
+.github_token
+*_token
