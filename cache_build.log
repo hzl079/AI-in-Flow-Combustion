@@ -1,0 +1,3 @@
+HDF5 /home/work/users/hzl/ranshao/RDE_data_H2.h5: /RDE_data_H2 (953, 5, 256, 1408)；布局 TCHW → TCHW，采样后 (953, 5, 128, 704)
+缓存已写入：/home/work/users/hzl/ranshao/cache/rde_128x704.npy (953, 5, 128, 704)
+缓存就绪：/home/work/users/hzl/ranshao/cache/rde_128x704.npy 形状=(953, 5, 128, 704)

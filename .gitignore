@@ -1,6 +1,20 @@
 # Runtime artifacts
-runs/
+runs/*
 cache/
+# 例外：公开参考运行 runs/full 的报告产物（图、指标、分析、最优权重）；
+# 大文件 predictions.npz 与 last.pt 仍排除。
+!runs/full/
+runs/full/*
+!runs/full/loss_curve.png
+!runs/full/train_log.json
+!runs/full/checkpoints/
+runs/full/checkpoints/*
+!runs/full/checkpoints/best.pt
+!runs/full/eval/
+runs/full/eval/*
+!runs/full/eval/*.png
+!runs/full/eval/*.json
+!runs/full/eval/*.md
 
 # Data files (large, license-restricted)
 *.h5

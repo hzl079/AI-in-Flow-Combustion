@@ -1,0 +1,4 @@
+[00:49:14] 训练已结束，开始评测
+缓存命中：/home/work/users/hzl/ranshao/cache/rde_128x704.npy (953, 5, 12评估�预测完成：50 步；来源：/home/work/users/hzl/ranshao/RDE_data_H2.h5；首步/末步归一化 MSE：0.0244637/0.806329；/home/work/users/hzl/ranshao/runs/full/eval
+[00:49:36] 评测退出码 0
+=0
